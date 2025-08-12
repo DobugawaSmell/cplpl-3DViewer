@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch x86_64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/MoltenVK_Tutorial.dir/src/main.cpp.o -o MoltenVK_Tutorial  -Wl,-rpath,/usr/local/lib /usr/local/lib/libvulkan.dylib
